@@ -1,6 +1,6 @@
 ---
 name: drama-dialogue-localizer
-description: Use when localizing Chinese short-drama dialogue only into natural North American English for DramaBox/ReelShort/Tallflix-style vertical dramas. Trigger for requests like "只翻译台词", "对白本地化", "中文台词后加英文", "把英文台词插入剧本", "只处理对白不翻译动作线", or "用美国人日常会说的台词". This skill keeps action lines unchanged, preserves Chinese dialogue, inserts localized English on the next line when requested, and uses Chinese as the source of truth when existing English differs from the Chinese.
+description: 'Use when localizing Chinese short-drama dialogue only into natural North American English for DramaBox/ReelShort/Tallflix-style vertical dramas. Trigger for requests like "只翻译台词", "对白本地化", "中文台词后加英文", "把英文台词插入剧本", "只处理对白不翻译动作线", or "用美国人日常会说的台词". This skill keeps action lines unchanged, preserves Chinese dialogue, inserts localized English on the next line when requested, and uses Chinese as the source of truth when existing English differs from the Chinese. A first US-culture version that also sets names, places, institutions, and the English or bilingual script uses em-us-localization. Second-pass polish of English that is already localized uses em-english-polish.'
 ---
 
 # Drama Dialogue Localizer
