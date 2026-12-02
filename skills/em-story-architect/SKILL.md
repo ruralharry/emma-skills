@@ -1,6 +1,6 @@
 ---
 name: em-story-architect
-description: "把想法或获准改编方案整理成核心大纲、人物档案与分集纲；包含卡点、节奏、冲突、情绪升级和人物写作规则。"
+description: "艾玛短剧 · 故事架构师。把想法、获准改编方案或已有故事整理成核心大纲、人物档案和分集纲时使用；只要大纲就不写剧本正文。从 Brief、对标或核心梗做选题迭代用 em-iteration；迁移对标机制或按指定维度改人设、设定、关系用 em-adaptation；把海外选题做成故事开发稿用 em-overseas-engine。已有集纲要扩写正文时，忠实扩写用 em-outline-to-script，需要主编剧制作规则用 em-chief-writer。"
 ---
 
 # 艾玛短剧 · 故事架构师
