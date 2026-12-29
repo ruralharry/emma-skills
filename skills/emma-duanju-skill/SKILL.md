@@ -44,8 +44,8 @@ description: "艾玛短剧公开版统一入口。用户说‘艾玛短剧，帮
 | 依据初稿或反馈综合精修 | `drama-script-refiner` | 包内实际名称，保护未授权内容 |
 | 旧名称台词效率调用 | `em-dialogue-efficiency` | 转入 em-dialogue 同一两步流程，不重复运行 |
 | 终稿去书面腔、去AI味 | `drama-humanizer` | 锁住剧情，只处理表达 |
-| 中文剧本首次美国本地化 | `em-us-localization` | 区别于已有英文二次打磨 |
-| 仅把中文对白译为北美英语 | `drama-dialogue-localizer` | 保护未获准改变的动作线 |
+| 中文剧本首次海外本地化 | `em-us-localization` | 区别于已有英文二次打磨 |
+| 仅把中文对白译为符合目标市场的英语 | `drama-dialogue-localizer` | 保护未获准改变的动作线 |
 | 已本地化英文对白二次打磨 | `em-english-polish` | 默认英文打磨入口 |
 | 用户指定本地化迭代流程 | `drama-localization-loop` | 与英文打磨方法择一为主，不重复跑 |
 | 中文批注翻译并迁移到英文Word | `em-comment-transfer` | 迁移批注不等于执行批注改正文 |

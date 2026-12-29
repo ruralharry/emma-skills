@@ -1,6 +1,6 @@
 # Faithful Colloquialization + QC — Localization Reference
 
-Distilled from a live loop session (Varkas Brothers E01–E09, 2026-06, client note: 英文台词"还是有点人机感/不够口语/不像美国真人"). Load this **with** the tell-catalog whenever a client says the English still reads translated. It covers the one governing rule, a ready phrase-swap dictionary, genre false-friends, profanity calibration, the QC verification recipe, version/output discipline, and macOS tooling.
+Distilled from a live loop session (Varkas Brothers E01–E09, 2026-06, client note: 英文台词"还是有点人机感/不够口语/不像当地人说话"). Load this **with** the tell-catalog whenever a client says the English still reads translated. It covers the one governing rule, a ready phrase-swap dictionary, genre false-friends, profanity calibration, the QC verification recipe, version/output discipline, and macOS tooling.
 
 ---
 

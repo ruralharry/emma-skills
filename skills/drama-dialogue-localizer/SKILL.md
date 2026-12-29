@@ -1,6 +1,6 @@
 ---
 name: drama-dialogue-localizer
-description: 'Use when localizing Chinese short-drama dialogue only into natural North American English for DramaBox/ReelShort/Tallflix-style vertical dramas. Trigger for requests like "只翻译台词", "对白本地化", "中文台词后加英文", "把英文台词插入剧本", "只处理对白不翻译动作线", or "用美国人日常会说的台词". This skill keeps action lines unchanged, preserves Chinese dialogue, inserts localized English on the next line when requested, and uses Chinese as the source of truth when existing English differs from the Chinese. A first US-culture version that also sets names, places, institutions, and the English or bilingual script uses em-us-localization. Second-pass polish of English that is already localized uses em-english-polish.'
+description: 'Use when localizing Chinese short-drama dialogue only into natural English suited to the target market for DramaBox/ReelShort/Tallflix-style vertical dramas. Trigger for requests like "只翻译台词", "对白本地化", "中文台词后加英文", "把英文台词插入剧本", "只处理对白不翻译动作线", or "用当地人日常会说的台词". This skill keeps action lines unchanged, preserves Chinese dialogue, inserts localized English on the next line when requested, and uses Chinese as the source of truth when existing English differs from the Chinese. A first localization for the target market that also sets names, places, institutions, and the English or bilingual script uses em-us-localization. Second-pass polish of English that is already localized uses em-english-polish.'
 ---
 
 # Drama Dialogue Localizer
@@ -25,7 +25,7 @@ Localize dialogue, not the whole script. Preserve action lines, scene headings, 
 Default target:
 
 - Platforms: DramaBox / ReelShort / Tallflix and similar overseas vertical-drama apps.
-- Audience: North American women, roughly 20-40.
+- Audience: the project’s target audience. Do not assume a region, age or gender.
 - Style: fast, short, sharp, emotional, natural spoken English, aiming for 9.8/10口语真实度.
 
 ## Fixed Prompt Contract
@@ -44,12 +44,12 @@ Internal process:
 1. Extract every dialogue line that needs localization.
 2. Understand context, relationships, conflict, emotion, and subtext for each line.
 3. Preserve plot information, relationship facts, props, threats, reversals, humiliation, flirtation, and emotional turns.
-4. Rewrite the English into North American vertical-drama spoken dialogue.
+4. Rewrite the English into locally natural vertical-drama spoken dialogue.
 5. Output only the Chinese dialogue line plus its localized English line.
 
 English dialogue requirements:
 
-- Use natural American English, not Chinese-translated English.
+- Use natural English for the target market, not Chinese-translated English.
 - Use contractions where natural, such as don't, can't, I'm, you're.
 - Prefer 1-8 words per line when the information allows it.
 - Make lines short, sharp, direct, and emotionally playable.
@@ -78,7 +78,7 @@ Localized English dialogue.
 
 ## Core Rule
 
-Do not translate Chinese sentence by sentence. Translate the character intent, scene function, power move, and subtext into what an American short-drama character would actually say.
+Do not translate Chinese sentence by sentence. Translate the character intent, scene function, power move, and subtext into what a character in the story’s setting would actually say.
 
 Good pattern:
 
